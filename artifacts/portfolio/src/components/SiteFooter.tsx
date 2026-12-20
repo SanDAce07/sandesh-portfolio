@@ -1,3 +1,4 @@
+import { contact } from "@/content";
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "wouter";
 
@@ -33,7 +34,7 @@ export function SiteFooter() {
           >
             LinkedIn <ArrowUpRight aria-hidden="true" size={14} />
           </a>
-          <a href="mailto:lamatamangs@warhawks.ulm.edu">
+          <a href={`mailto:${contact.email}`}>
             Email <ArrowUpRight aria-hidden="true" size={14} />
           </a>
         </div>

@@ -1,3 +1,4 @@
+import { contact } from "@/content";
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { Link, useLocation } from "wouter";
@@ -42,7 +43,7 @@ export function Navbar() {
 
         <a
           className="talk-link desktop-talk"
-          href="mailto:lamatamangs@warhawks.ulm.edu?subject=Portfolio%20inquiry"
+          href={`mailto:${contact.email}?subject=Portfolio%20inquiry`}
         >
           Let&apos;s talk <ArrowUpRight aria-hidden="true" size={16} />
         </a>
@@ -81,7 +82,7 @@ export function Navbar() {
             ))}
             <a
               className="mobile-nav-link"
-              href="mailto:lamatamangs@warhawks.ulm.edu?subject=Portfolio%20inquiry"
+              href={`mailto:${contact.email}?subject=Portfolio%20inquiry`}
             >
               Let&apos;s talk
             </a>

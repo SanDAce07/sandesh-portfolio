@@ -1,5 +1,5 @@
 export const contact = {
-  email: "lamatamangs@warhawks.ulm.edu",
+  email: "lamatamangs@gmail.com",
   github: "https://github.com/SanDAce07",
   linkedin: "https://www.linkedin.com/in/sandesh-lama-tamang-521410262",
 };

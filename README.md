@@ -59,4 +59,4 @@ No required environment variables are needed for the portfolio deployment.
 
 ## Data and Privacy
 
-The website displays professional portfolio information and a university email address. It intentionally omits a public phone number and exact street address.
+The website displays professional portfolio information and a personal email address. It intentionally omits a public phone number and exact street address.
