@@ -29,8 +29,8 @@ export default function AboutPage() {
         <div>
           <p className="eyebrow">About me</p>
           <h1>Sandesh Lama Tamang</h1>
-          <img className="graduation" src="/graduation.jpg" width="720" height="960"
-            alt="Sandesh Lama Tamang holding his University of Louisiana Monroe diploma on graduation day" />
+          <img className="graduation" src="/ulm-graduation.png" width="800" height="800"
+            alt="Sandesh Lama Tamang in a maroon cap and gown holding his University of Louisiana Monroe diploma" />
         </div>
         <div className="about-copy">
           <p>
