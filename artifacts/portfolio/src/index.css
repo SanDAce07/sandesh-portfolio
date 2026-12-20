@@ -1205,3 +1205,26 @@ button {
     padding-block: 38px;
   }
 }
+
+.graduation {
+  display: block;
+  width: min(100%, 320px);
+  height: auto;
+  margin-top: 28px;
+  border-radius: 12px;
+}
+.degree {
+  display: block;
+  margin-top: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.project-visual.tableau-preview {
+  background: #143e42;
+  padding-inline: 5%;
+}
+.tableau-preview img {
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+}

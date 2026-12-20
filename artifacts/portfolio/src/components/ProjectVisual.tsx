@@ -8,49 +8,16 @@ export function ProjectVisual({
   type: ProjectVisualType;
   number: string;
 }) {
-  if (type === "power-bi") {
+  if (type === "louisiana" || type === "aging") {
+    const audit = type === "louisiana";
     return (
-      <div
-        className="project-visual visual-power-bi"
-        aria-label="Abstract Power BI dashboard preview"
-      >
+      <div className="project-visual tableau-preview">
         <span className="visual-number">{number}</span>
-        <div className="dashboard-window">
-          <div className="window-bar">
-            <i />
-            <i />
-            <i />
-          </div>
-          <div className="dashboard-grid">
-            <div className="dashboard-sidebar">
-              <span />
-              <span />
-              <span />
-              <span />
-            </div>
-            <div className="dashboard-main">
-              <div className="dashboard-heading">
-                <span />
-                <span />
-              </div>
-              <div className="dashboard-chart">
-                <i />
-                <i />
-                <i />
-                <i />
-                <i />
-              </div>
-              <div className="dashboard-table">
-                <span />
-                <span />
-                <span />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div className="visual-label">
-          <BarChart3 aria-hidden="true" size={18} /> Microsoft Power BI
-        </div>
+        <img src={audit ? "/louisiana.png" : "/aging.png"}
+          alt={audit ? "Louisiana audit findings by year, category and government type" : "Receivables aging with the 90+ day bucket selected"} />
+        <span className="visual-label">
+          <BarChart3 aria-hidden="true" size={18} /> {audit ? "Tableau" : "Tableau · 90+ days selected"}
+        </span>
       </div>
     );
   }

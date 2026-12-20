@@ -14,7 +14,7 @@ export function SiteFooter() {
             SLT<span>.</span>
           </Link>
           <p className="footer-copy">
-            Accounting and Computer Information Systems student based in Monroe,
+            Accounting and Computer Information Systems graduate based in Monroe,
             Louisiana.
           </p>
         </div>

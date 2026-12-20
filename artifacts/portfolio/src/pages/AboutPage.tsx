@@ -28,13 +28,15 @@ export default function AboutPage() {
       <header className="about-intro">
         <div>
           <p className="eyebrow">About me</p>
-          <h1>Accounting discipline. Systems curiosity.</h1>
+          <h1>Sandesh Lama Tamang</h1>
+          <img className="graduation" src="/graduation.jpg" width="720" height="960"
+            alt="Sandesh Lama Tamang holding his University of Louisiana Monroe diploma on graduation day" />
         </div>
         <div className="about-copy">
           <p>
-            I&apos;m a CPA-track Accounting and Computer Information Systems
-            double major at the University of Louisiana Monroe, expected to
-            graduate in December 2026 with 150 credit hours.
+            I graduated from the University of Louisiana Monroe in December 2026
+            with two B.B.A. degrees, one in Accounting and one in Computer
+            Information Systems. I completed 150 credit hours on the CPA track.
           </p>
           <p>
             I&apos;m interested in the point where financial work, data,
@@ -44,9 +46,9 @@ export default function AboutPage() {
             to review.
           </p>
           <p>
-            My operational background also shaped how I work: stay organized,
-            communicate clearly, take ownership of the process, and leave
-            reliable records behind.
+            In my receivables project, a reviewer can select an aging bucket in
+            Tableau and see which invoices make up the balance. That ability to
+            trace a number back to its source guides how I build reports.
           </p>
         </div>
       </header>

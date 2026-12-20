@@ -86,13 +86,11 @@ export default function ExperiencePage() {
           <section>
             <p className="eyebrow">Education</p>
             <GraduationCap aria-hidden="true" className="sidebar-icon" />
-            <h3>Double B.B.A.</h3>
-            <p className="sidebar-lead">
-              Accounting & Computer Information Systems
-            </p>
-            <p>University of Louisiana Monroe</p>
-            <p>Expected December 2026</p>
-            <p>CPA track · 150 credit hours upon graduation</p>
+            <h3>University of Louisiana Monroe</h3>
+            <p>December 16, 2026 · 150 credit hours completed</p>
+            <p className="mini-label">Diplomas on Parchment</p>
+            <a className="degree" href="https://www.parchment.com/lp/award/9aa72880-0fed-4b39-854c-dde0b4ba57d1">B.B.A. in Accounting ↗</a>
+            <a className="degree" href="https://www.parchment.com/lp/award/f058ea10-de3c-4075-abc9-4a283c4d1402">B.B.A. in Computer Information Systems ↗</a>
           </section>
 
           <section>

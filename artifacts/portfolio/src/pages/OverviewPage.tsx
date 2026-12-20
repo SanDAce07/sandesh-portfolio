@@ -38,7 +38,7 @@ export default function OverviewPage() {
           systems roles
         </div>
         <p className="eyebrow">
-          Hello, I&apos;m Sandesh — Accounting + CIS student
+          Hello, I&apos;m Sandesh — Accounting + CIS graduate
         </p>
         <h1 className="display-heading">
           I make financial work feel <em>clear.</em>
@@ -46,7 +46,7 @@ export default function OverviewPage() {
         <p className="hero-summary">
           I combine accounting discipline with systems thinking to build
           organized analyses, review-ready documentation, and practical tools
-          using Power BI, Excel, SQL, Python, and QuickBooks.
+          using Tableau, Power BI, Excel, SQL and Python.
         </p>
         <div className="hero-actions">
           <Link href="/work" className="button button-primary">
@@ -63,7 +63,7 @@ export default function OverviewPage() {
             <span>Accounting foundation</span>
           </div>
           <div>
-            <strong>Power BI</strong>
+            <strong>Tableau + Power BI</strong>
             <span>Data organization and presentation</span>
           </div>
           <div>

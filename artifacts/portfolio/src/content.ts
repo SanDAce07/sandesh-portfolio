@@ -13,13 +13,13 @@ export const capabilities = [
   "Internal controls",
   "Microsoft Power BI",
   "Microsoft Excel",
-  "QuickBooks",
+  "Tableau",
   "SQL",
   "Python",
   "Accounting information systems",
 ];
 
-export type ProjectVisual = "power-bi" | "accounting" | "grc" | "portfolio";
+export type ProjectVisual = "louisiana" | "aging" | "accounting" | "grc" | "portfolio";
 
 export interface Project {
   number: string;
@@ -37,34 +37,44 @@ export interface Project {
 export const projects: Project[] = [
   {
     number: "01",
-    title: "Louisiana Governmental Audit Dashboard",
-    category: "Data visualization · Governmental audit",
-    summary:
-      "A Microsoft Power BI dashboard that turns governmental audit information into an organized, traceable, and readable visual resource.",
+    title: "Louisiana Governmental Audit Findings",
+    category: "Tableau · Governmental audit",
+    summary: "Across 60 local audit reports, half had no financial statement findings. The other half contained 65. This dashboard lets reviewers investigate where findings recur.",
     work: [
-      "Organized and classified audit information for structured analysis.",
-      "Maintained traceability from the visual presentation back to source material.",
-      "Designed dashboard views that make the information easier to review and communicate.",
+      "Organized five years of reports from 12 local governments.",
+      "Classified findings by category, severity and repeat status.",
+      "Linked the analysis to audit records and a source registry.",
     ],
-    methods: [
-      "Data organization",
-      "Classification",
-      "Source traceability",
-      "Visual presentation",
-    ],
-    tools: ["Microsoft Power BI", "Audit data", "Data visualization"],
-    href: "https://github.com/SanDAce07/accounting-projects-portfolio",
-    linkLabel: "View related portfolio",
-    visual: "power-bi",
+    methods: ["Classification", "Source tracing", "Trend analysis"],
+    tools: ["Tableau", "Excel"],
+    href: "https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/audit-projects/louisiana-audit-findings",
+    linkLabel: "Explore the audit dashboard",
+    visual: "louisiana",
   },
   {
     number: "02",
+    title: "Accounts Receivable Aging",
+    category: "Tableau · Collections",
+    summary: "Which customers should collections contact first? Select an aging bucket to see overdue balances and the invoices behind them.",
+    work: [
+      "Grouped sample invoices by days past due.",
+      "Compared the five largest overdue balances.",
+      "Flagged credit balances and missing due dates for review.",
+    ],
+    methods: ["Aging analysis", "Exception review"],
+    tools: ["Tableau", "Excel"],
+    href: "https://github.com/SanDAce07/accounting-projects-portfolio/tree/main/accounts-receivable/ar-aging-dashboard",
+    linkLabel: "Explore the aging dashboard",
+    visual: "aging",
+  },
+  {
+    number: "03",
     title: "Accounting & Audit Projects Portfolio",
     category: "Accounting workflows · Audit documentation",
     summary:
       "A collection of practical projects that connects accounting procedures, supporting records, validation, and review-ready documentation.",
     work: [
-      "Built AR aging, cash application, bank reconciliation, and variance-review workflows.",
+      "Linked trial balances to financial statements and examined three years of Trex results.",
       "Applied audit confirmation procedures and documented alternative procedures and conclusions.",
       "Developed SQL checks and reusable workpaper structures to validate and explain the work performed.",
     ],
@@ -74,13 +84,13 @@ export const projects: Project[] = [
       "Audit evidence",
       "Workpaper documentation",
     ],
-    tools: ["Microsoft Excel", "SQL", "QuickBooks", "Audit workpapers"],
+    tools: ["Microsoft Excel", "PostgreSQL", "Audit workpapers"],
     href: "https://github.com/SanDAce07/accounting-projects-portfolio",
     linkLabel: "View project repository",
     visual: "accounting",
   },
   {
-    number: "03",
+    number: "04",
     title: "GRC & IT Audit Toolkit",
     category: "Controls · Systems · Automation",
     summary:
@@ -102,7 +112,7 @@ export const projects: Project[] = [
     visual: "grc",
   },
   {
-    number: "04",
+    number: "05",
     title: "Professional Portfolio Website",
     category: "Portfolio engineering · Content design",
     summary:
